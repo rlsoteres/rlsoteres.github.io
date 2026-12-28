@@ -29,7 +29,7 @@ redirect_from:
 - **2025 – 2025.** NSF EAR 21-43533. Postdoctoral fellowship
 - **2022 – 2025.** ANID FONDECYT Postdoctoral grant 3220537. Principal investigator
 - **2022 – 2026.** ANID FONDECYT Regular 1220550. Collaborator
-- **2019 – 2020.** Núcleo Milenio Paleoclima. postdoctoral fellowship
+- **2019 – 2020.** Núcleo Milenio Paleoclima. Postdoctoral fellowship
 - **2016 – 2019.** CONICYT National Doctoral Fellowship 21161417
 
 ## Editorial work and service
@@ -42,13 +42,15 @@ redirect_from:
 
 ## Teaching
 
-- Geodiversity, geopatrimony and geoconservation, M.Sc. in Management and conservation of Subantarctic environments, Universidad de Magallanes (2026 - present)
-- Geosystems, Ph.D. in Antarctic and Subantarctic Sciences, Universidad de Magallanes (2026 - present)
-- Glacial Geology, M.Sc. in Antarctic Sciences: Glaciology mention, Universidad de Magallanes (2022 - present)
-- Dynamic and Climatic Geomorphology, Pontificia Universidad Católica de Chile (2022)
-- Fundamentals of Natural Systems and Hydrology, Universidad de Concepción (2021)
-- Tectonic Geomorphology, Universidad Alberto Hurtado (2018 – 2021)
-- Monograph in Physical Geography, Universidad Metropolitana de Ciencias de la Educación (2019 – 2020)
+- **Geodiversity, geopatrimony and geoconservation**, M.Sc. in Management and conservation of Subantarctic environments, Universidad de Magallanes (2026 - present)
+- **Geosystems**, Ph.D. in Antarctic and Subantarctic Sciences, Universidad de Magallanes (2026 - present)
+- **Patagonian Icefields Research Program (PIRP)**, Meridión Foundation and Universidad de Magallanes (2023 - present)
+- **Glacial Geology**, M.Sc. in Antarctic Sciences: Glaciology mention, Universidad de Magallanes (2022 - present)
+- **Dynamic and Climatic Geomorphology**, Pontificia Universidad Católica de Chile (2022)
+- **Fundamentals of Natural Systems** and **Hydrology**, Universidad de Concepción (2021)
+- **Tectonic Geomorphology**, Universidad Alberto Hurtado (2018 – 2021)
+- **Monograph in Physical Geography**, Universidad Metropolitana de Ciencias de la Educación (2019 – 2020)
+- **Physical Geography of Chile**, Universidad San Sebastián (2016)
 
 ## Publications
 
