@@ -52,6 +52,6 @@ Maps and morphometry extend the record where dates are missing. We measured 3,08
 - Holocene history of Grey glacier, Southern Patagonian Icefield
 - Rock glaciers of the Fuegian Andes (~54.5°S): inventory, controls and potential kinematics
 
-## Let collaborate
+## Let´s collaborate
 
 I welcome proposals for joint projects, and students interested in glacial geomorphology and geochronology: [rodrigo.soteres@umag.cl](mailto:rodrigo.soteres@umag.cl)
