@@ -29,16 +29,17 @@ redirect_from:
 - **2025 – 2025.** NSF EAR 21-43533. Postdoctoral fellowship
 - **2022 – 2025.** ANID FONDECYT Postdoctoral grant 3220537. Principal investigator
 - **2022 – 2026.** ANID FONDECYT Regular 1220550. Collaborator
+- **2020 – 2025.** NSF EAR 2001352. Collaborator
 - **2019 – 2020.** Núcleo Milenio Paleoclima. Postdoctoral fellowship
 - **2016 – 2019.** CONICYT National Doctoral Fellowship 21161417
 
 ## Editorial work and service
 
-- Associate editor, [*Geomorphica*](https://journals.psu.edu/geomorphica/)
+- Associate editor, [*Geomorphica*](https://journals.psu.edu/geomorphica/) (2023– present)
 - Vice-chair, Volcano-Ice Interactions Commission, IACS/IAVCEI (2022 – 2024)
 - Mountain Cryosphere Group, Association of Polar Early Career Scientists (2019 – 2021)
 - Fundación Glaciares Chilenos (2020 – present)
-- Reviewer for *Communications Earth & Environment*, *Earth and Planetary Science Letters*, *Geomorphology*, *Natural Hazards* and *Palaeogeography, Palaeoclimatology, Palaeoecology*
+- Reviewer for *Communications Earth & Environment*, *Earth and Planetary Science Letters*, *Geomorphology*, *Natural Hazards*, *Palaeogeography, Palaeoclimatology, Palaeoecology* and *IPCC AR6)
 
 ## Teaching
 
