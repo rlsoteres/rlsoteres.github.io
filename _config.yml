@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Glacial Geomorphology from Patagonia"
+title                    : "Rodrigo L. Soteres"
 title_separator          : "-"
 name                     : &name "Glacial Geomorphology from Patagonia"
 description              : &description "Moraines and cosmogenics in the southern tip of South America"
