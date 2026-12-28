@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vQTC-eSP-LSOdSDoGbqNlC2B5Ax9CzzutKrEaZS6n7Qd18f-CBJMpnbW3-8DiliRPRaT91AMvego46u/pub?embedded=true" width="100%" height="500px"></iframe>
+<iframe src="https://drive.google.com/file/d/12-GIpAloajbIC8wtK0J3qtip8YEWSKsl/view?usp=sharing" width="100%" height="500px"></iframe>
 
 <!-- Después de src=se pone la url entre comillas -->
 
