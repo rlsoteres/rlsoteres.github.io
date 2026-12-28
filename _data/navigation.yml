@@ -4,10 +4,11 @@
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
 
+#Las líneas nuevas deben tener **2 espacios al inicio**
+
 main:
 
-
-- title: "Projects"
+  - title: "Projects"
     url: /projects/
 
   - title: "Publications"
