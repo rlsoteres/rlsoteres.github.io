@@ -23,7 +23,7 @@ Host: Centro de Investigación GAIA-Antártica, Universidad de Magallanes
 
 **ANID FOVI** · 2024 – 2026
 
-International network on the geodiversity of the Región de Magallanes, working towards a UNESCO Global Geopark.
+International network on the geodiversity of the Región de Magallanes.
 
 ## As collaborator
 
