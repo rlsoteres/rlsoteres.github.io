@@ -28,7 +28,7 @@ redirect_from:
 - **2024 – 2026.** ANID FOVI, geodiversity in Magallanes. Collaborator
 - **2025 – 2025.** NSF EAR 21-43533. Postdoctoral fellowship
 - **2022 – 2025.** ANID FONDECYT Postdoctoral grant 3220537. Principal investigator
-- **2022 – 2026.** ANID FONDECYT Regular 1220550. Collaborator
+- **2022 – 2026.** ANID FONDECYT Regular 1220550. Co-Principal investigator
 - **2020 – 2025.** NSF EAR 2001352. Collaborator
 - **2019 – 2020.** Núcleo Milenio Paleoclima. Postdoctoral fellowship
 - **2016 – 2019.** CONICYT National Doctoral Fellowship 21161417
