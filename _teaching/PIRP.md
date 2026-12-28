@@ -9,7 +9,7 @@ location: "Torres del Paine, Chile"
 ---
 
 <div style="text-align: center;"> 
-    <img src="/images/PIRP.jpg" alt="2023" style="width:70%; height:auto;">
+    <img src="/images/PIRP.jpg" alt="2023" style="width:90%; height:auto;">
 </div>
 
 ---
