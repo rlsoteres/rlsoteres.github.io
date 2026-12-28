@@ -52,5 +52,5 @@ redirect_from:
 
 ## Publications
 
-See the [full list](/publications/), [Google Scholar](https://scholar.google.es/citations?user=VBYUvaMAAAAJ&hl=es) or [ORCID](https://orcid.org/0000-0003-3647-5342).
+See the [full list](/publications/), [Google Scholar](https://scholar.google.es/citations?user=VBYUvaMAAAAJ&hl=es), [ORCID](https://orcid.org/0000-0003-3647-5342) or [ResearchGate](https://www.researchgate.net/profile/Rodrigo-Soteres?ev=hdr_xprf).
 
