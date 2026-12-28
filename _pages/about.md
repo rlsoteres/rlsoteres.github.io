@@ -8,7 +8,8 @@ redirect_from:
   - /about.html
 ---
 
-**How do Patagonian glaciers respond when the climate warms?** I am a glacial geomorphologist at the Universidad de Magallanes in Punta Arenas, Chile. I reconstruct where glaciers stood in the past, when they retreated and why, to put today's ice loss in a longer context.
+**How do Patagonian glaciers respond when the climate warms?** 
+I am a glacial geomorphologist at the Universidad de Magallanes in Punta Arenas, Chile. I reconstruct where glaciers stood in the past, when they retreated and why, to put today's ice loss in a longer context.
 
 I combine geomorphological mapping, cosmogenic nuclide dating of moraines (<sup>10</sup>Be), and paleoglacier reconstruction.
 
